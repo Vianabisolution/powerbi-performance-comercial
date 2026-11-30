@@ -36,9 +36,11 @@ Transformar dados comerciais em informações gerenciais para apoiar a tomada de
 - Visualização de dados.
 - Segmentação e filtros interativos.
 
+
 ## Visualização do dashboard
 
-Imagem do relatório comercial a ser adicionada ao repositório.
+![Dashboard de Performance Comercial](./Dashboard_Vendas_LinkedIn.png)
+
 
 ## Aplicação de negócio
 
